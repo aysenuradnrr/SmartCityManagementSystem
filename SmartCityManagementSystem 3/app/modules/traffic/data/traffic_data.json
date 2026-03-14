@@ -1,0 +1,39 @@
+{
+  "locations": [
+    {"id": 1, "city": "Çorum", "district": "Merkez", "street": "Atatürk Caddesi"},
+    {"id": 2, "city": "Çorum", "district": "Merkez", "street": "İstiklal Caddesi"},
+    {"id": 3, "city": "Çorum", "district": "Merkez", "street": "Cumhuriyet Caddesi"}
+  ],
+  "vehicles": [
+    {"id": 1, "plate": "34ABC34", "type": "Car", "location_id": 1, "speed": 120},
+    {"id": 2, "plate": "06BJ216", "type": "Ambulance", "location_id": 1, "speed": 80},
+    {"id": 3, "plate": "35CD456", "type": "Car", "location_id": 1, "speed": 0},
+    {"id": 4, "plate": "16EF789", "type": "Car", "location_id": 1, "speed": 45},
+    {"id": 5, "plate": "01GH012", "type": "Motorcycle", "location_id": 1, "speed": 60},
+    {"id": 6, "plate": "34IJ345", "type": "Motorcycle", "location_id": 1, "speed": 0},
+    {"id": 7, "plate": "07KL678", "type": "Car", "location_id": 1, "speed": 30},
+    {"id": 8, "plate": "10MN901", "type": "Bus", "location_id": 1, "speed": 50},
+    {"id": 9, "plate": "55OP234", "type": "Bus", "location_id": 1, "speed": 0},
+    {"id": 10, "plate": "48QR567", "type": "Bus", "location_id": 1, "speed": 70},
+    {"id": 11, "plate": "27ST890", "type": "Ambulance", "location_id": 2, "speed": 90},
+    {"id": 12, "plate": "34UV123", "type": "Car", "location_id": 2, "speed": 0},
+    {"id": 13, "plate": "34WX456", "type": "Car", "location_id": 2, "speed": 110},
+    {"id": 14, "plate": "06YZ789", "type": "Motorcycle", "location_id": 2, "speed": 130},
+    {"id": 15, "plate": "35AB012", "type": "Motorcycle", "location_id": 2, "speed": 0},
+    {"id": 16, "plate": "16CD345", "type": "Bus", "location_id": 2, "speed": 40},
+    {"id": 17, "plate": "01EF678", "type": "Bus", "location_id": 2, "speed": 55},
+    {"id": 18, "plate": "34GH901", "type": "Bus", "location_id": 2, "speed": 0},
+    {"id": 19, "plate": "07IJ234", "type": "Bus", "location_id": 2, "speed": 25},
+    {"id": 20, "plate": "10KL567", "type": "Car", "location_id": 2, "speed": 65},
+    {"id": 21, "plate": "55MN890", "type": "Car", "location_id": 3, "speed": 0},
+    {"id": 22, "plate": "48OP123", "type": "Car", "location_id": 3, "speed": 75},
+    {"id": 23, "plate": "27QR456", "type": "Car", "location_id": 3, "speed": 85},
+    {"id": 24, "plate": "34ST789", "type": "Motorcycle", "location_id": 3, "speed": 0},
+    {"id": 25, "plate": "06UV012", "type": "Ambulance", "location_id": 3, "speed": 95},
+    {"id": 26, "plate": "35WX345", "type": "Motorcycle", "location_id": 3, "speed": 0},
+    {"id": 27, "plate": "16YZ678", "type": "Motorcycle", "location_id": 3, "speed": 115},
+    {"id": 28, "plate": "01AB901", "type": "Car", "location_id": 3, "speed": 0},
+    {"id": 29, "plate": "34CD234", "type": "Bus", "location_id": 3, "speed": 35},
+    {"id": 30, "plate": "07EF567", "type": "Bus", "location_id": 3, "speed": 45}
+  ]
+}

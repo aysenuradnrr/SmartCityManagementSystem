@@ -1,0 +1,22 @@
+2025-12-21 16:21 | 35AB012 | Kırmızı Işık İhlali (Geçiş Hızı: 93 km/s) | 2500.0 TL
+2025-12-21 16:21 | 06YZ789 | Kırmızı Işık İhlali (Geçiş Hızı: 99 km/s) | 2500.0 TL
+2025-12-22 17:53 | 27QR456 | Hız Sınırı İhlali (140 km/s) | 2000.0 TL
+2025-12-22 17:59 | 34WX456 | Kırmızı Işık İhlali (Geçiş Hızı: 102 km/s) | 2500.0 TL
+2025-12-22 17:59 | 35AB012 | Kırmızı Işık İhlali (Geçiş Hızı: 95 km/s) | 2500.0 TL
+2025-12-22 17:59 | 06YZ789 | Kırmızı Işık İhlali (Geçiş Hızı: 119 km/s) | 2500.0 TL
+2025-12-22 17:59 | 34GH901 | Kırmızı Işık İhlali (Geçiş Hızı: 98 km/s) | 2500.0 TL
+2025-12-22 18:00 | 10KL567 | Kırmızı Işık İhlali (Geçiş Hızı: 99 km/s) | 2500.0 TL
+2025-12-22 18:00 | 07IJ234 | Kırmızı Işık İhlali (Geçiş Hızı: 115 km/s) | 2500.0 TL
+2025-12-22 18:00 | 34UV123 | Kırmızı Işık İhlali (Geçiş Hızı: 119 km/s) | 2500.0 TL
+2025-12-22 22:00 | 06YZ789 | Kırmızı Işık İhlali (Geçiş Hızı: 98 km/s) | 2500.0 TL
+2025-12-22 22:00 | 10KL567 | Kırmızı Işık İhlali (Geçiş Hızı: 95 km/s) | 2500.0 TL
+2025-12-22 22:05 | 35AB012 | Kırmızı Işık İhlali (Geçiş Hızı: 108 km/s) | 2500.0 TL
+2025-12-22 22:06 | 06YZ789 | Kırmızı Işık İhlali (Geçiş Hızı: 82 km/s) | 2500.0 TL
+2025-12-22 22:07 | 34GH901 | Kırmızı Işık İhlali (Geçiş Hızı: 120 km/s) | 2500.0 TL
+2025-12-22 22:07 | 07IJ234 | Kırmızı Işık İhlali (Geçiş Hızı: 115 km/s) | 2500.0 TL
+2025-12-22 22:08 | 55MN890 | Hız Sınırı İhlali (127 km/s) | 1500.0 TL
+2025-12-22 22:08 | 34ABC34 | Hız Sınırı İhlali (155 km/s) | 2000.0 TL
+2025-12-22 22:08 | 07IJ234 | Hız Sınırı İhlali (131 km/s) | 2000.0 TL
+2025-12-22 22:08 | 10KL567 | Hız Sınırı İhlali (128 km/s) | 1500.0 TL
+2025-12-22 22:08 | 16CD345 | Hız Sınırı İhlali (121 km/s) | 1500.0 TL
+2025-12-22 22:08 | 55OP234 | Hız Sınırı İhlali (126 km/s) | 1500.0 TL

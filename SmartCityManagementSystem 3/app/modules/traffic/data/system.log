@@ -1,0 +1,66 @@
+[2025-12-21 15:19:39] [BİLGİ] Tüm geçmiş temizlendi. Sistem sıfırlandı.
+[2025-12-21 16:20:45] [SİSTEM] CANLI SİMÜLASYON BAŞLATILDI: İstiklal Caddesi, Merkez, Çorum
+[2025-12-21 16:21:03] [UYARI] İHLAL TESPİTİ: 35AB012
+[2025-12-21 16:21:03] [BİLGİ] CEZA İŞLENDİ: 35AB012 - Kırmızı Işık İhlali (Geçiş Hızı: 93 km/s) (2500.0 TL)
+[2025-12-21 16:21:16] [UYARI] KAZA OLAYI: 34UV123 kaygan zeminde kaza yaptı.
+[2025-12-21 16:21:28] [UYARI] İHLAL TESPİTİ: 06YZ789
+[2025-12-21 16:21:28] [BİLGİ] CEZA İŞLENDİ: 06YZ789 - Kırmızı Işık İhlali (Geçiş Hızı: 99 km/s) (2500.0 TL)
+[2025-12-22 17:53:03] [SİSTEM] GENEL TRAFİK RADAR TARAMASI BAŞLATILDI
+[2025-12-22 17:53:04] [BİLGİ] CEZA İŞLENDİ: 27QR456 - Hız Sınırı İhlali (140 km/s) (2000.0 TL)
+[2025-12-22 17:53:16] [SİSTEM] DETAYLI İSTATİSTİK RAPORU HAZIRLANIYOR...
+[2025-12-22 17:59:19] [SİSTEM] CANLI SİMÜLASYON BAŞLATILDI: İstiklal Caddesi, Merkez, Çorum
+[2025-12-22 17:59:22] [UYARI] İHLAL TESPİTİ: 34WX456
+[2025-12-22 17:59:22] [BİLGİ] CEZA İŞLENDİ: 34WX456 - Kırmızı Işık İhlali (Geçiş Hızı: 102 km/s) (2500.0 TL)
+[2025-12-22 17:59:22] [UYARI] İHLAL TESPİTİ: 35AB012
+[2025-12-22 17:59:22] [BİLGİ] CEZA İŞLENDİ: 35AB012 - Kırmızı Işık İhlali (Geçiş Hızı: 95 km/s) (2500.0 TL)
+[2025-12-22 17:59:47] [UYARI] İHLAL TESPİTİ: 06YZ789
+[2025-12-22 17:59:47] [BİLGİ] CEZA İŞLENDİ: 06YZ789 - Kırmızı Işık İhlali (Geçiş Hızı: 119 km/s) (2500.0 TL)
+[2025-12-22 17:59:52] [UYARI] İHLAL TESPİTİ: 34GH901
+[2025-12-22 17:59:52] [BİLGİ] CEZA İŞLENDİ: 34GH901 - Kırmızı Işık İhlali (Geçiş Hızı: 98 km/s) (2500.0 TL)
+[2025-12-22 18:00:16] [UYARI] İHLAL TESPİTİ: 10KL567
+[2025-12-22 18:00:16] [BİLGİ] CEZA İŞLENDİ: 10KL567 - Kırmızı Işık İhlali (Geçiş Hızı: 99 km/s) (2500.0 TL)
+[2025-12-22 18:00:17] [UYARI] İHLAL TESPİTİ: 07IJ234
+[2025-12-22 18:00:17] [BİLGİ] CEZA İŞLENDİ: 07IJ234 - Kırmızı Işık İhlali (Geçiş Hızı: 115 km/s) (2500.0 TL)
+[2025-12-22 18:00:48] [UYARI] İHLAL TESPİTİ: 34UV123
+[2025-12-22 18:00:48] [BİLGİ] CEZA İŞLENDİ: 34UV123 - Kırmızı Işık İhlali (Geçiş Hızı: 119 km/s) (2500.0 TL)
+[2025-12-22 18:00:52] [UYARI] KAZA OLAYI: 01EF678 kaygan zeminde kaza yaptı.
+[2025-12-22 18:01:04] [SİSTEM] Simülasyon sonlandırıldı.
+[2025-12-22 18:01:07] [SİSTEM] GENEL TRAFİK RADAR TARAMASI BAŞLATILDI
+[2025-12-22 18:01:15] [SİSTEM] DETAYLI İSTATİSTİK RAPORU HAZIRLANIYOR...
+[2025-12-22 18:07:24] [SİSTEM] CANLI SİMÜLASYON BAŞLATILDI: İstiklal Caddesi, Merkez, Çorum
+[2025-12-22 18:07:30] [SİSTEM] Simülasyon sonlandırıldı.
+[2025-12-22 21:56:38] [SİSTEM] CANLI SİMÜLASYON BAŞLATILDI: İstiklal Caddesi, Merkez, Çorum
+[2025-12-22 21:56:40] [UYARI] Hava Koşulları uyarısı: Kötü hava koşulları nedeniyle plakayı okuyamadı.
+[2025-12-22 21:56:44] [UYARI] Hava Koşulları uyarısı: Kötü hava koşulları nedeniyle plakayı okuyamadı.
+[2025-12-22 22:00:56] [SİSTEM] CANLI SİMÜLASYON BAŞLATILDI: İstiklal Caddesi, Merkez, Çorum
+[2025-12-22 22:00:59] [UYARI] İHLAL TESPİTİ: 06YZ789
+[2025-12-22 22:00:59] [BİLGİ] CEZA İŞLENDİ: 06YZ789 - Kırmızı Işık İhlali (Geçiş Hızı: 98 km/s) (2500.0 TL)
+[2025-12-22 22:00:59] [UYARI] İHLAL TESPİTİ: 10KL567
+[2025-12-22 22:00:59] [BİLGİ] CEZA İŞLENDİ: 10KL567 - Kırmızı Işık İhlali (Geçiş Hızı: 95 km/s) (2500.0 TL)
+[2025-12-22 22:04:55] [SİSTEM] CANLI SİMÜLASYON BAŞLATILDI: İstiklal Caddesi, Merkez, Çorum
+[2025-12-22 22:05:00] [UYARI] Hava Koşulları uyarısı: Kötü hava koşulları nedeniyle plakayı okuyamadı.
+[2025-12-22 22:05:02] [UYARI] Hava Koşulları uyarısı: Kötü hava koşulları nedeniyle plakayı okuyamadı.
+[2025-12-22 22:05:51] [SİSTEM] CANLI SİMÜLASYON BAŞLATILDI: İstiklal Caddesi, Merkez, Çorum
+[2025-12-22 22:05:55] [UYARI] İHLAL TESPİTİ: 35AB012
+[2025-12-22 22:05:55] [BİLGİ] CEZA İŞLENDİ: 35AB012 - Kırmızı Işık İhlali (Geçiş Hızı: 108 km/s) (2500.0 TL)
+[2025-12-22 22:06:13] [UYARI] KAZA OLAYI: 01EF678 kaygan zeminde kaza yaptı.
+[2025-12-22 22:06:15] [UYARI] KAZA OLAYI: 34WX456 kaygan zeminde kaza yaptı.
+[2025-12-22 22:06:16] [UYARI] KAZA OLAYI: 07IJ234 kaygan zeminde kaza yaptı.
+[2025-12-22 22:06:26] [UYARI] İHLAL TESPİTİ: 06YZ789
+[2025-12-22 22:06:26] [BİLGİ] CEZA İŞLENDİ: 06YZ789 - Kırmızı Işık İhlali (Geçiş Hızı: 82 km/s) (2500.0 TL)
+[2025-12-22 22:06:26] [UYARI] KAZA OLAYI: 06YZ789 kaygan zeminde kaza yaptı.
+[2025-12-22 22:06:48] [UYARI] KAZA OLAYI: 16CD345 kaygan zeminde kaza yaptı.
+[2025-12-22 22:07:02] [UYARI] İHLAL TESPİTİ: 34GH901
+[2025-12-22 22:07:02] [BİLGİ] CEZA İŞLENDİ: 34GH901 - Kırmızı Işık İhlali (Geçiş Hızı: 120 km/s) (2500.0 TL)
+[2025-12-22 22:07:11] [UYARI] KAZA OLAYI: 10KL567 kaygan zeminde kaza yaptı.
+[2025-12-22 22:07:27] [UYARI] İHLAL TESPİTİ: 07IJ234
+[2025-12-22 22:07:27] [BİLGİ] CEZA İŞLENDİ: 07IJ234 - Kırmızı Işık İhlali (Geçiş Hızı: 115 km/s) (2500.0 TL)
+[2025-12-22 22:07:45] [SİSTEM] Simülasyon sonlandırıldı.
+[2025-12-22 22:07:59] [SİSTEM] GENEL TRAFİK RADAR TARAMASI BAŞLATILDI
+[2025-12-22 22:08:11] [BİLGİ] CEZA İŞLENDİ: 55MN890 - Hız Sınırı İhlali (127 km/s) (1500.0 TL)
+[2025-12-22 22:08:14] [BİLGİ] CEZA İŞLENDİ: 34ABC34 - Hız Sınırı İhlali (155 km/s) (2000.0 TL)
+[2025-12-22 22:08:17] [BİLGİ] CEZA İŞLENDİ: 07IJ234 - Hız Sınırı İhlali (131 km/s) (2000.0 TL)
+[2025-12-22 22:08:21] [BİLGİ] CEZA İŞLENDİ: 10KL567 - Hız Sınırı İhlali (128 km/s) (1500.0 TL)
+[2025-12-22 22:08:22] [BİLGİ] CEZA İŞLENDİ: 16CD345 - Hız Sınırı İhlali (121 km/s) (1500.0 TL)
+[2025-12-22 22:08:25] [BİLGİ] CEZA İŞLENDİ: 55OP234 - Hız Sınırı İhlali (126 km/s) (1500.0 TL)
+[2025-12-22 22:08:33] [SİSTEM] DETAYLI İSTATİSTİK RAPORU HAZIRLANIYOR...
